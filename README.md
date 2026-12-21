@@ -38,11 +38,11 @@ Linux           ██████████████████░░░�
 
 ### 📺 Latest YouTube Videos
 <!-- YOUTUBE:START -->
+- [AI Customer Support Agent System Design: Refunds That Never Pay Twice](https://www.youtube.com/watch?v=shH-ZXfn0Cc)
 - [Design a Health AI Agent | AI Agent System Design Interview &lpar;Ep. 1&rpar;](https://www.youtube.com/watch?v=rOIkxYtT7_M)
 - [AI Engineer Interview Questions &lpar;The Follow-Ups Fail You&rpar;](https://www.youtube.com/watch?v=QeW87p7vLqk)
 - [Best Open-Source AI Models for Coding and Security &lpar;Don&#39;t Run Them Like This&rpar;](https://www.youtube.com/watch?v=Ugtld5SJBfM)
 - [Forget CodeRabbit &amp; Greptile: Use This Free AI Code Reviewer](https://www.youtube.com/watch?v=lNJRQjdQLw4)
-- [Drunken gamer](https://www.youtube.com/watch?v=U7izK2z5i30)
 <!-- YOUTUBE:END -->
 
 ---
