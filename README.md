@@ -38,11 +38,11 @@ Linux           ██████████████████░░░�
 
 ### 📺 Latest YouTube Videos
 <!-- YOUTUBE:START -->
+- [6 Indian Banks Hit in 12 Days: What Actually Happened &lpar;Security Engineer Explains&rpar;](https://www.youtube.com/watch?v=zfyi5oy5ZPE)
 - [AI Code Review Agent System Design: Real Bugs, No Spam &lpar;Like CodeRabbit&rpar;](https://www.youtube.com/watch?v=-RFMGTQjB4A)
 - [AI Coding Agent System Design: GitHub Issue to Tested PR &lpar;Sandbox, MCP, Evals&rpar;](https://www.youtube.com/watch?v=6GYmf-oNAoM)
 - [AI DevOps Agent System Design: 400 Alerts, 1 Root Cause &lpar;Kubernetes, Kafka, MCP&rpar;](https://www.youtube.com/watch?v=UjioIUEICVI)
 - [AI Customer Support Agent System Design: Refunds That Never Pay Twice](https://www.youtube.com/watch?v=shH-ZXfn0Cc)
-- [Design a Health AI Agent | AI Agent System Design Interview &lpar;Ep. 1&rpar;](https://www.youtube.com/watch?v=rOIkxYtT7_M)
 <!-- YOUTUBE:END -->
 
 ---
